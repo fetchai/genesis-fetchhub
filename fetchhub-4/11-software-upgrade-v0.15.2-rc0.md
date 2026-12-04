@@ -88,7 +88,7 @@ The output must print exactly the following version string:
 v0.15.2-rc0-0-g8c9efb4
 ```
 
-Start the node using the new `fetchd` binary (v0.15.2-rc0) and the same configuration you usually use to start the node.
+Start the node using the new `fetchd` binary (`v0.15.2-rc0`) and the same configuration you usually use to start the node.
 > Non-mandatory: The `--halt-height` cli switch does not need to be provided anymore at `fetchd` commandline, nor the `halt-height` setting in the config file, as the chain halt has already happened and the new binary will continue to follow the chain.
 
 ⚠️ Monitor your node's logs, paying particular attention to whether the node has started successfully and whether it has resumed following the chain. This may take some time, but eventually chain consensus should resume, and the logs should show that the node is processing new blocks again.
