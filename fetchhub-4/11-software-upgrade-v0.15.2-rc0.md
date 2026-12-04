@@ -34,14 +34,15 @@ The chain halt is planned to happen exactly at the `30445927` block height, with
 3. Define the halt height using one of the following 2 options depending on your need:
    * EITHER commandline switch: `fetchd` commandline add the `--halt-height 30445927` switch,
    * OR in the `config/app.toml` config file set `halt-height = 30445927` in the top-level scope
-4. Start the node again using the ❗**\*OLD\*** `fetchd` binary (v0.15.1)❗ and wait until the chain halt happens at the `30445927` block height.
+4. Start the node again using the ❗**\*OLD\*** `fetchd` binary (v0.15.1)❗,  and wait until the chain halt happens at the `30445927` block height.
 
 ## Upgrade itself
 
 ⚠️Wait until the node halts itself gracefully at the preconfigured block height `30445927`, then you can proceed with the upgrade.
 
-Verify in the log, that the node has reached the preconfigured halt height `30445927`, and that it does not proceed with block processing anymore.
-❗If you see in the log, that nodes continues with processing new blocks beyond the `30445927` block height, then something is not right, and you should **\*NOT\*** proceed with the upgrade, but rather contact the validator community on Discord or Telegram.❗
+Verify in the log, that the node has reached the preconfigured halt height `30445927`, and that it does not proceed with block processing anymore. 
+
+❗If you see in the log, that nodes continues with processing new blocks beyond the `30445927` block height, then something is not right, and you should **\*NOT\*** proceed with the upgrade, but rather contact the validator community on Discord or Telegram.
 
 > ⚠️If the node stopped processing new blocks, but process didn't exit gracefully on it's onw, attempt manual stop - first try graceful stop by sending SIGTERM via `kill -15 <PID>`, and if that doesn't help kill it forcefully via `kill -9 <PID>`.
 
