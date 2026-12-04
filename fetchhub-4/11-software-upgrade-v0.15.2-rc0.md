@@ -44,7 +44,7 @@ Verify in the log, that the node has reached the preconfigured halt height `3044
 
 ❗If you see in the log, that nodes continues with processing new blocks beyond the `30445927` block height, then something is not right, and you should **\*NOT\*** proceed with the upgrade, but rather contact the validator community on Discord or Telegram.
 
-> ⚠️If the node stopped processing new blocks, but process didn't exit gracefully on it's onw, attempt manual stop - first try graceful stop by sending SIGTERM via `kill -15 <PID>`, and if that doesn't help kill it forcefully via `kill -9 <PID>`.
+> ⚠️If the node stopped processing new blocks at `30445927` height, but process didn't exit gracefully on it's onw, attempt manual stop - first try graceful stop by sending SIGTERM via `kill -15 <PID>`, and if that doesn't help kill it forcefully via `kill -9 <PID>`.
 
 ### Install new `fetchd` node binary
 
