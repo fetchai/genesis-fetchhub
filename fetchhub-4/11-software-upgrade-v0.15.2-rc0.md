@@ -48,9 +48,12 @@ Verify in the log, that the node has reached the preconfigured halt height `3044
 
 ### Install new `fetchd` node binary
 
-Either use the docker image `fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl` (highly recommended)
+#### Option 1: Use the Docker image (highly recommended)
+Please use the `fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl` docker image from public Docker Hub image repository.
+This is recommended route.
 
-Or download the precompiled static binaries from the depending on your CPU architecture:
+#### Option 2: Use the precompiled static binaries
+Download the precompiled static binaries from the depending on your CPU architecture:
 * `x86_64`:
   ```shell
     curl -LO https://github.com/fetchai/fetchd/releases/download/v0.15.2-rc0/fetchd_v0.15.2-rc0-8c9efb4_static_linux_x86_64.tgz
