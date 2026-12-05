@@ -52,6 +52,14 @@ Verify in the log, that the node has reached the preconfigured halt height `3044
 Please use the `fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl` docker image from public Docker Hub image repository.
 This is recommended route.
 
+### Synchronise on Validators channel on Discord
+Monitor the `validator-hub` channel on Discord what is happening with other validators.
+In particular, how many validators actually halted at the predefined height and are ready to proceed further.
+
+❗❗❗ Please do **\*NOT\*** progreress further with the upgrade unless validators will not reach the agreement on the discord channel, that the emergency upgrade is going ahead.
+
+❗❗❗ Wait until the validators have reached a clear and unambiguous agreement in the `validator-hub` Discord channel. Proceed to the next steps **\*ONLY IF\*** such an agreement has been reached.
+
 #### Option 2: Use the precompiled static binaries
 Download the precompiled static binaries from the depending on your CPU architecture:
 * `x86_64`:
