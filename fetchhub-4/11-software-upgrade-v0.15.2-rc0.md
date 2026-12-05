@@ -34,7 +34,7 @@ The chain halt is planned to happen exactly at the `30445927` block height, with
 3. Define the halt height using one of the following 2 options depending on your need:
    * EITHER commandline switch: `fetchd` commandline add the `--halt-height 30445927` switch,
    * OR in the `config/app.toml` config file set `halt-height = 30445927` in the top-level scope
-4. Start the node again using the ❗**\*OLD\*** `fetchd` binary (v0.15.1)❗,  and wait until the chain halt happens at the `30445927` block height.
+4. Start the node again using the ❗**OLD** `fetchd` binary (v0.15.1)❗,  and wait until the chain halt happens at the `30445927` block height.
 
 ## Upgrade itself
 
