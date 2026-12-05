@@ -46,12 +46,6 @@ Verify in the log, that the node has reached the preconfigured halt height `3044
 
 > ⚠️If the node stopped processing new blocks at `30445927` height, but process didn't exit gracefully on it's onw, attempt manual stop - first try graceful stop by sending SIGTERM via `kill -15 <PID>`, and if that doesn't help kill it forcefully via `kill -9 <PID>`.
 
-### Install new `fetchd` node binary
-
-#### Option 1: Use the Docker image (highly recommended)
-Please use the `fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl` docker image from public Docker Hub image repository.
-This is recommended route.
-
 ### Synchronise on Validators channel on Discord
 Monitor the `validator-hub` channel on Discord what is happening with other validators.
 In particular, how many validators actually halted at the predefined height and are ready to proceed further.
@@ -59,6 +53,12 @@ In particular, how many validators actually halted at the predefined height and 
 ❗❗❗ Please do **\*NOT\*** progreress further with the upgrade unless validators will not reach the agreement on the discord channel, that the emergency upgrade is going ahead.
 
 ❗❗❗ Wait until the validators have reached a clear and unambiguous agreement in the `validator-hub` Discord channel. Proceed to the next steps **\*ONLY IF\*** such an agreement has been reached.
+
+### Install new `fetchd` node binary
+
+#### Option 1: Use the Docker image (highly recommended)
+Please use the `fetchai/fetchd:v0.15.2-rc0-8c9efb4-musl` docker image from public Docker Hub image repository.
+This is recommended route.
 
 #### Option 2: Use the precompiled static binaries
 Download the precompiled static binaries from the depending on your CPU architecture:
