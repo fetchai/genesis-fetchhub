@@ -26,7 +26,7 @@ The precompiled static binaries are exactly the same (= identical) as the binari
 This emergency upgrade is **strictly** halt-height based.
 The chain halt is planned to happen exactly at the `30445927` block height, with estimated halt time on **Dec 5th 2026 at 12:05 UTC (24h format)** (`2026-12-05T12:05:00Z`).
 
-## PREREQUISITE: The chain halt
+## PREREQUISITE: Schedule the Chain Halt
 ⚠️The chain halt is **manual** and **must** be preconfigured manually ❗**BEFORE**❗ the halt block height `30445927` (ideally before Dec 5th 2026 at 11:00 UTC (24h format)) on each node by all validators and node operators using the following steps:
 
 1. Gracefully stop your node
