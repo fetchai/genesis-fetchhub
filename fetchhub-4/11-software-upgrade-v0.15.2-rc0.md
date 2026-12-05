@@ -96,7 +96,7 @@ The output must print exactly the following version string:
 v0.15.2-rc0-0-g8c9efb4
 ```
 
-Make sure that the `--halt-height` cli switch will **\*NOT\*** be provided anymore at `fetchd` commandline, and the `halt-height` setting in the `app.toml` config filewill be set to `0` (`halt-height = 0`) or the option is removed from the conifg file.
+Make sure that the `--halt-height` cli switch will **\*NOT\*** be provided anymore at `fetchd` commandline, and the **\*revert\*** the `halt-height` setting in the `app.toml` config file back to `0` (`halt-height = 0`) or remove the setting from the conifg file.
 
 Start the node using the new `fetchd` binary (`v0.15.2-rc0`) and the same configuration you usually use to start the node.
 
