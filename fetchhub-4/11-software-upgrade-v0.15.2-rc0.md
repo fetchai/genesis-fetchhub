@@ -98,7 +98,7 @@ v0.15.2-rc0-0-g8c9efb4
 
 Make sure that the `--halt-height` cli switch will **\*NOT\*** be provided anymore at `fetchd` commandline, and the **\*revert\*** the `halt-height` setting in the `app.toml` config file back to `0` (`halt-height = 0`) or remove the setting from the conifg file.
 
-Start the node using the new `fetchd` binary (`v0.15.2-rc0`) and the same configuration you usually use to start the node.
+👉 Start the node using the new `fetchd` binary (`v0.15.2-rc0`) and the same configuration you usually use to start the node.
 
 
 ⚠️ Monitor your node's logs, paying particular attention to whether the node has started successfully and whether it has resumed following the chain. This may take some time, but eventually chain consensus should resume, and the logs should show that the node is processing new blocks again.
