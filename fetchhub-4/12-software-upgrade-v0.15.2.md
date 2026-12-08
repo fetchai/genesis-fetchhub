@@ -4,8 +4,7 @@ This guide describes the procedure for the regular software upgrade to `fetchd v
 
 The upgrade is scheduled to take place at the preconfigured block halt height `30579097` (estimated halt time: `2026-12-14T11:45:00Z`).
 
-For details, see the [Governance Proposal #42: Post-emergency Maintenance Upgrade](https://www.mintscan.io/fetchai/proposals/42).
-> ⚠️ Note: This governance proposal has not yet been triggered. This notice will be removed once it has been triggered.
+For details, see the [Governance Proposal #43: Post-Emergency Maintenance Upgrade (v0.15.2)](https://www.mintscan.io/fetchai/proposals/43).
 
 # About the upgrade
 
