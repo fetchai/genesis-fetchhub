@@ -40,7 +40,13 @@ Once this happens, node operators can proceed with installation of the new `v0.1
 
 ## Install new fetchd version
 
-You can either build the `fetchd` executable locally, or use the Docker image prepared for this release.
+You can either use the Docker image prepared for this release (recommended), or build the `fetchd` executable locally.
+
+### Docker image
+> We recommend this option, since it makes sure that the node binary is exactly the same for everyone who chooses this option.
+
+Please use `fetchai/fetchd:v0.15.2-c973f0c-musl` docker image publicly accessible on Docker Hub image repository. 
+It is a multi-platform image for `x86_64` & `aarch64` CPU architectures, containing **\*static (musl) linux build\*** of `fetchd` binary.
 
 ### Local build
 
@@ -78,9 +84,6 @@ v0.15.2-0-gc973f0c
 ```
 Make sure the version is correct before proceeding further.
 
-### Docker image
-
-Please use the Docker image corresponding to the `v0.15.2` release, if one is provided for your deployment workflow.
 
 ## Backup your node (**\*not\*** mandatory, but recommended)
 
