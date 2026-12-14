@@ -69,11 +69,20 @@ git clean -fd
 git checkout v0.15.2
 ```
 
-Now install the new `fetchd` version:
+Now install the new `fetchd` version.
 
-```bash
-make install
-```
+You can choose from dynamically or statically linked builds.
+The statically linked build is recommended, since it is more portable and does not depend on the libraries installed on your machine.
+
+* **EITHER** **\*dynamically\*** linked build:
+   ```bash
+   make install
+   ```
+
+* **OR** **\*statically\*** linked build:
+   ```bash
+   make install-static
+   ```
 
 Verify the version of the `fetchd` executable:
 ```shell
