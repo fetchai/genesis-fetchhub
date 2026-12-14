@@ -45,7 +45,8 @@ You can either use the Docker image prepared for this release (recommended), or 
 ### Docker image
 > We recommend this option, since it makes sure that the node binary is exactly the same for everyone who chooses this option.
 
-Please use `fetchai/fetchd:v0.15.2-c973f0c-musl` docker image publicly accessible on Docker Hub image repository. 
+Please use `fetchai/fetchd:v0.15.2-c973f0c-musl` docker image publicly accessible on Docker Hub image repository.
+
 It is a multi-platform image for `x86_64` & `aarch64` CPU architectures, containing **\*static (musl) linux build\*** of `fetchd` binary.
 
 ### Local build
